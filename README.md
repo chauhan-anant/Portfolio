@@ -5,7 +5,7 @@
 ### AI/ML Developer · Frontend Developer · B.Tech CSE @ COER University
 
 [![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-Visit_Portfolio-8b5cf6?style=for-the-badge)](https://coder-anant.github.io)
-[![GitHub](https://img.shields.io/badge/GitHub-coder--anant-181717?style=for-the-badge&logo=github)](https://github.com/coder-anant)
+[![GitHub](https://img.shields.io/badge/GitHub-chauhan--anant-181717?style=for-the-badge&logo=github)](https://github.com/chauhan-anant)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-anant--chauhan0071-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/anant-chauhan0071)
 [![Email](https://img.shields.io/badge/Email-chauhananant32@gmail.com-EA4335?style=for-the-badge&logo=gmail)](mailto:chauhananant32@gmail.com)
 
@@ -174,7 +174,7 @@ Anthropic Claude Code · Cisco Cybersecurity Essentials · Python TDD (IBM) · G
 |---|---|
 | **Email** | [chauhananant32@gmail.com](mailto:chauhananant32@gmail.com) |
 | **Phone** | +91 9927735915 |
-| **GitHub** | [github.com/coder-anant](https://github.com/coder-anant) |
+| **GitHub** | [github.com/coder-anant](https://github.com/chauhan-anant) |
 | **LinkedIn** | [linkedin.com/in/anant-chauhan0071](https://www.linkedin.com/in/anant-chauhan0071) |
 | **Location** | Haridwar, Uttarakhand, India |
 
